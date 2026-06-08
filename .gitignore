@@ -1,0 +1,29 @@
+# Generated pipeline outputs — regenerate with: python oncoextract_pipeline.py
+data/raw/*
+!data/raw/.gitkeep
+data/staging/*
+!data/staging/.gitkeep
+data/extract/*
+!data/extract/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+venv/
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
